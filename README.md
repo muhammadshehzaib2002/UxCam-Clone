@@ -4,7 +4,7 @@ UXClone is a powerful, self-hosted session replay and user analytics platform in
 
 <p align="center">
   <a href="https://REPLACE-WITH-YOUR-VPS-URL"><img src="https://img.shields.io/badge/Live%20Demo-Visit-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"></a>
-  <a href="https://github.com/muhammadshehzaib/UxCam-Clone"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/muhammadshehzaib2002/UxCam-Clone"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ The fastest way to get UXClone running is using Docker Compose.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/muhammadshehzaib/UxCam-Clone.git
+git clone https://github.com/muhammadshehzaib2002/UxCam-Clone.git
 cd UxCam-Clone
 ```
 

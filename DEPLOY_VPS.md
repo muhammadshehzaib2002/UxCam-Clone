@@ -30,7 +30,7 @@ ss -tlnp | grep -E ':(3001|3009) ' || echo "3001 and 3009 are FREE"
 ## 3. Clone
 ```bash
 mkdir -p /opt/uxcam && cd /opt/uxcam
-git clone https://github.com/muhammadshehzaib/UxCam-Clone.git .
+git clone https://github.com/muhammadshehzaib2002/UxCam-Clone.git .
 ```
 
 ## 4. Create `.env`
